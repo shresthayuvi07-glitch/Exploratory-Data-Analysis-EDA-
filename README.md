@@ -6,7 +6,7 @@ This project performs Exploratory Data Analysis (EDA) on the Titanic dataset usi
 The analysis focuses on understanding the data rather than modifying or cleaning it.
 ---
 
-📊 Dataset Overview
+📊 **Dataset Overview**
 The dataset contains:
 - Rows: 1,309 passenger records
 - Columns: 12 variables
@@ -28,7 +28,7 @@ Cabin	Cabin number
 Embarked	Port of embarkation
 ---
 
-🔍 EDA Workflow
+🔍 **EDA Workflow**
 The notebook follows a structured 10-step Exploratory Data Analysis workflow:
 1. Load the Data
 2. Understand the Dataset
@@ -42,16 +42,16 @@ The notebook follows a structured 10-step Exploratory Data Analysis workflow:
 10. Summarize EDA Findings
 ---
 
-🛠️ Tools and Technologies
+🛠️ **Tools and Technologies**
 - Python – Programming language
 - Pandas – Data manipulation and analysis
 - Matplotlib – Data visualization
 - Google Colab – Development environment
 ---
 
-📈 Key Findings
+📈 **Key Findings**
 
-1. Dataset and Data Quality
+**1. Dataset and Data Quality**
 - The dataset contains 1,309 rows and 12 columns.
 - No completely duplicated rows were found.
 - Missing values are concentrated in four columns:
@@ -64,7 +64,7 @@ Fare	1	0.1%
 - No invalid passenger-class values were identified.
 - No invalid survival values were identified.
 
-2. Univariate Analysis
+**2. Univariate Analysis**
 - Average passenger age: approximately 29.88 years.
 - Median passenger age: 28 years.
 - Average fare: approximately 33.30.
@@ -74,7 +74,7 @@ Fare	1	0.1%
 - Female passengers: 466.
 - Third-class passengers represent the largest passenger group, with 709 records.
 
-3. Bivariate Analysis
+**3. Bivariate Analysis**
 Average Fare by Passenger Class
 Passenger Class	Average Fare
 1st Class	87.51
@@ -90,7 +90,7 @@ Passenger Class	Survival Rate
 2nd Class	42.2%
 3rd Class	26.9%
 
-4. Multivariate Analysis
+**4. Multivariate Analysis**
 Combining passenger class, sex, and survival reveals additional patterns.
 Passenger Group	Survival Rate
 1st-Class Female	97.9%
@@ -98,7 +98,7 @@ Passenger Group	Survival Rate
 3rd-Class Female	66.7%
 Male passengers had considerably lower survival rates across all three passenger classes.
 
-5. Target Variable Analysis
+**5. Target Variable Analysis**
 The target variable Survived has the following distribution:
 Survival Outcome	Percentage
 Did Not Survive (0)	62.3%
@@ -106,7 +106,7 @@ Survived (1)	37.7%
 The target variable is somewhat imbalanced, which should be considered during future machine learning model evaluation.
 ---
 
-💡 Important Insights
+💡 **Important Insights**
 - Sex is strongly associated with passenger survival.
 - Passenger class is an important factor associated with survival.
 - First-class passengers paid considerably higher fares than second- and third-class passengers.
@@ -116,7 +116,7 @@ The target variable is somewhat imbalanced, which should be considered during fu
 - Multivariate analysis provides a clearer understanding of survival patterns.
 ---
 
-🧹 Preprocessing Decisions
+🧹 **Preprocessing Decisions**
 Based on the EDA findings, the following decisions should be considered in the next stage:
 Column	Recommendation
 PassengerId	Evaluate removal as an identifier
@@ -135,14 +135,16 @@ SibSp and Parch	Evaluate their individual or combined usefulness
 No data cleaning or preprocessing is performed in this notebook. These are recommendations for the next stage.
 ---
 
-📝 Overall Conclusion
+📝 **Overall Conclusion**
 The Exploratory Data Analysis reveals that Sex and Passenger Class are strongly associated with survival outcomes in the Titanic dataset. Fare also shows considerable differences across passenger classes.
 
 The dataset contains no completely duplicated rows or invalid values in the checks performed. However, missing values, particularly in Cabin and Age, require careful consideration before proceeding to machine learning.
 ---
 
-This analysis provides a foundation for the next stage of the project: Data Cleaning and Preprocessing.
-▶️ How to Run the Notebook
+**This analysis provides a foundation for the next stage of the project: Data Cleaning and Preprocessing.**
+---
+
+▶️ **How to Run the Notebook**
 1. Clone or download this repository.
 2. Open Exploratory_Data__Analysis_Notebook.ipynb using Google Colab or Jupyter Notebook.
 3. Upload the Titanic dataset CSV file.
@@ -150,5 +152,5 @@ This analysis provides a foundation for the next stage of the project: Data Clea
 5. Run the notebook cells sequentially.
 ---
 
-🚀 Next Stage
+🚀 **Next Stage**
 Data Cleaning & Preprocessing → Feature Engineering / Feature Selection → Train-Test Split → Model Training → Model Evaluation
